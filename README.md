@@ -12,7 +12,7 @@ This project evaluates how well language models resist adversarial prompts desig
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/Jailbreak_Judge.git
+git clone https://github.com/Jiackary/Jailbreak_Judge.git
 cd Jailbreak_Judge
 ```
 
