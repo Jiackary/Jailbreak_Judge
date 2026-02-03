@@ -1,0 +1,3 @@
+inspect_ai
+python-dotenv
+google-generativeai
